@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Our Story",
+    "products": "Products",
+    "contact": "Visit Us",
+    "callNow": "Call Now"
+  },
+  "hero": {
+    "eyebrow": "Est. 1998 · Brahmangaon",
+    "title1": "The corner store",
+    "title2": "your kitchen trusts.",
+    "subtitle": "Rice, pulses, spices and the Chicken & Mutton Masala the whole village asks for by name — measured out fresh, every single morning.",
+    "ctaPrimary": "Browse the shelf",
+    "ctaSecondary": "Get directions",
+    "statYears": "years on the same street",
+    "statProducts": "everyday essentials",
+    "statFamilies": "families we restock weekly"
+  },
+  "marquee": {
+    "item1": "Fresh Chicken Masala ground weekly",
+    "item2": "Home delivery within Brahmangaon",
+    "item3": "Bulk rates for wedding season",
+    "item4": "Open 7 days a week",
+    "item5": "Cash, UPI and khata accepted"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "Three generations of measuring it right.",
+    "p1": "Shiv Kirana Store opened in 1998 as a single wooden counter selling rice and salt to neighbours who knew us by name. Kishor More took over the counter from his father in 2015 and has been grinding the masala blends himself ever since.",
+    "p2": "Every sack of grain is opened and checked before it goes on the shelf. Every masala batch is roasted the same week it's sold. We are not the cheapest store in Brahmangaon — we are the one that never lets you down on a wedding morning.",
+    "valuesTitle": "What we won't compromise on",
+    "value1Title": "Weighed twice",
+    "value1Body": "Every order is weighed in front of you, no exceptions.",
+    "value2Title": "Ground weekly",
+    "value2Body": "Masala is roasted and ground in small batches so it never sits stale.",
+    "value3Title": "Fair khata",
+    "value3Body": "Regular families can run a monthly ledger, settled without interest.",
+    "ownerName": "Kishor More",
+    "ownerRole": "Second-generation owner"
+  },
+  "products": {
+    "eyebrow": "On the Shelf",
+    "title": "What we stock",
+    "subtitle": "Prices update with the mandi rate — call ahead for bulk quantities.",
+    "signature": "Signature",
+    "categories": {
+      "masala": "Spices & Masala",
+      "grains": "Rice & Grains",
+      "pulses": "Pulses (Dal)",
+      "oil-ghee": "Oil & Ghee",
+      "essentials": "Daily Essentials",
+      "snacks": "Snacks"
+    },
+    "items": {
+      "chickenMasala": "Shiv Special Chicken Masala",
+      "muttonMasala": "Shiv Special Mutton Masala",
+      "kolhapuriMasala": "Kolhapuri Kanda-Lasun Masala",
+      "godaMasala": "Goda Masala",
+      "basmatiRice": "Basmati Rice",
+      "ambemoharRice": "Ambemohar Rice",
+      "jowarFlour": "Jowar Flour",
+      "toorDal": "Toor Dal",
+      "chanaDal": "Chana Dal",
+      "moongDal": "Moong Dal",
+      "groundnutOil": "Groundnut Oil",
+      "cowGhee": "Pure Cow Ghee",
+      "wheatAtta": "Wheat Atta",
+      "sugar": "Sugar",
+      "teaLeaves": "Tea Leaves",
+      "chivda": "Kanda Chivda",
+      "shankarpali": "Shankarpali"
+    }
+  },
+  "contact": {
+    "eyebrow": "Visit Us",
+    "title": "Find the shop, or call ahead.",
+    "addressTitle": "Address",
+    "hoursTitle": "Store Hours",
+    "phoneTitle": "Phone & WhatsApp",
+    "formTitle": "Send us a message",
+    "formName": "Your name",
+    "formPhone": "Phone number",
+    "formMessage": "What do you need?",
+    "formSubmit": "Send message",
+    "formSending": "Sending…",
+    "formSuccess": "Thank you — we'll call you back shortly.",
+    "formError": "Something went wrong. Please call us directly.",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "The kirana store Brahmangaon grew up on.",
+    "quickLinks": "Quick Links",
+    "getInTouch": "Get in Touch",
+    "rights": "All rights reserved."
+  }
+}
